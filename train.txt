@@ -1,0 +1,3 @@
+Hello, I am a simple AI.
+This is a starter dataset to help the AI learn.
+You can add more data here.
